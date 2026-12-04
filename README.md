@@ -83,7 +83,7 @@ python -c "import json; d=json.load(open('HybridSense/Final Results/C/results_c/
 
 ### 数据可用性与引用
 
-本仓库是稿件配套材料的访问入口。建议引用：程璨，唐毓邦，王伟，李兵，游兰. HybridSense：一种面向真实环境下的混合作者代码的检测框架. 软件学报, 2026. http://www.jos.org.cn/1000-9825/0000.htm。引用本仓库时请注明实际使用的 Git 提交；可从[本说明核对的数据与结果快照](https://github.com/aiorx/Submission-Materials-for-Journal-of-Software/tree/67041b1f7c1daad8ce1a1848c9382573db8dec3b)开始。正式出版信息以期刊记录为准。
+本仓库是稿件配套材料的访问入口。建议引用：程璨，唐毓邦，王伟，李兵，游兰. HybridSense：一种面向真实环境下的混合作者代码的检测框架. 软件学报, 2026. http://www.jos.org.cn/1000-9825/0000.htm。引用本仓库时请注明实际使用的 Git 提交；可从[本说明核对的数据与结果快照](https://github.com/aiorx/Submission-Materials-for-Journal-of-Software/tree/249566a5f1f8c3f0e8507641bda36d942b6eb07c)开始。正式出版信息以期刊记录为准。
 
 仓库当前没有统一的顶层许可证。复用或再分发第三方源文件前，请核对其上游许可和声明。关联数据存缴、审稿访问链接和公开永久地址的要求见[《软件学报》论文关联数据存缴共享政策](https://www.jos.org.cn/jos/news/view/20250311111210001)。已知时间线索的去偏结论仅适用于论文表 1 列出的处理规则，不能排除清单之外的时间信号。
 
@@ -168,6 +168,6 @@ The paper reports experiments on two NVIDIA RTX 4090 GPUs (24 GB each), describe
 
 ### Data availability and citation
 
-This repository is the access point for the manuscript’s supplementary materials. Suggested citation: Cheng C, Tang YB, Wang W, Li B, You L. *HybridSense: A Detection Framework for Mixed-Authorship Code in Real-World Environments*. Journal of Software, 2026. http://www.jos.org.cn/1000-9825/0000.htm. Cite the Git commit you used; the [data and results snapshot checked for this README](https://github.com/aiorx/Submission-Materials-for-Journal-of-Software/tree/67041b1f7c1daad8ce1a1848c9382573db8dec3b) is a starting point. Refer to the journal record for formal publication details.
+This repository is the access point for the manuscript’s supplementary materials. Suggested citation: Cheng C, Tang YB, Wang W, Li B, You L. *HybridSense: A Detection Framework for Mixed-Authorship Code in Real-World Environments*. Journal of Software, 2026. http://www.jos.org.cn/1000-9825/0000.htm. Cite the Git commit you used; the [data and results snapshot checked for this README](https://github.com/aiorx/Submission-Materials-for-Journal-of-Software/tree/249566a5f1f8c3f0e8507641bda36d942b6eb07c) is a starting point. Refer to the journal record for formal publication details.
 
 The repository currently has no top-level license. Check upstream licenses and notices before reusing or redistributing third-party source files. See the [Journal of Software research data deposit and sharing policy](https://www.jos.org.cn/jos/news/view/20250311111210001) for requirements on deposit, reviewer access, and persistent public access. The temporal-debiasing conclusion applies only to the processing rules listed in Table 1; signals outside that list cannot be ruled out.
